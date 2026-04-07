@@ -1,4 +1,4 @@
-# 🏋️ Online Fitness Coaching Platform ER Diagram
+# Online Fitness Coaching Platform ER Diagram
 
 ##  Overview
 
@@ -115,7 +115,7 @@ Feedback given by trainers.
 
 ---
 
-## 🔗 Relationships
+##  Relationships
 
 * One trainer can manage many clients
 * One trainer can create multiple plans
